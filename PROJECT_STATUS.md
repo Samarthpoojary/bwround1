@@ -1,11 +1,11 @@
 # Project Status — Signal Intercept Round 1
 
 ## Current status
-- Stage: 0 — Claude handoff prepared; app implementation not started
+- Stage: 0 — Handoff files uploaded; app implementation not started
 - Last updated: 2026-11-30
-- Claude: Project “Signal Intercept — Round 1” created and project instructions saved. The brief and checkpoint files still need to be added as project context.
-- Repository: `https://github.com/Samarthpoojary/bwround1` is empty and public; connected locally as `origin`.
-- Next action: Add the four handoff files to GitHub, then begin Stage 1 in Claude.
+- Claude: Project “Signal Intercept — Round 1” exists and its project instructions are saved.
+- Repository: public GitHub repository at https://github.com/Samarthpoojary/bwround1. The four handoff files are on the `main` branch.
+- Next action: Add the repository context to the Claude Project, then begin Stage 1 in an editing-capable workspace.
 
 ## Stage checklist
 - [ ] Stage 1: Inspect folder, choose minimal structure, build first local playable host/player flow with clearly labeled demo data
@@ -28,5 +28,5 @@
 - `START_HERE.md` — copy-ready Claude kickoff instructions
 
 ## Checks and blockers
-- Checks run: none; app implementation has not started.
+- Checks run: GitHub repository contents verified after upload; no app checks run.
 - Blockers: Supabase credentials are not connected. Keep local work usable and request credentials only when needed for Stage 4.
