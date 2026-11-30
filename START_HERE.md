@@ -1,8 +1,9 @@
-# Start Here in Claude
+# Start here — Signal Intercept
 
-Open this local folder as the Claude project (it is linked to the empty `bwround1` GitHub repository), then paste this request into a new Claude chat:
+Open this repository in Copilot and ask it to read `PROJECT_BRIEF.md`, `PROJECT_STATUS.md`, and `CLAUDE.md` first.
 
-> Read `CLAUDE.md`, `PROJECT_BRIEF.md`, and `PROJECT_STATUS.md` before changing anything. Start Stage 1 only: inspect this folder, choose and explain a minimal implementation structure, then build the first local playable version of the host and player flows using clearly labeled demo data. Keep data access behind a small service layer so Supabase can be connected later. Do not deploy, do not add real puzzle content, and do not put credentials in files. Follow the stage checkpoint rules in `CLAUDE.md` and update `PROJECT_STATUS.md` before you stop. If a missing decision blocks Stage 1, ask me using a short numbered multiple-choice questionnaire; otherwise record a reversible recommendation and continue.
+The current code is an unverified Supabase-backed draft with separate `index.html` (players) and `host.html` (host) pages. Continue from the existing files; do not replace them with a new scaffold. The event word and puzzles are intentionally unset.
 
-After each completed stage, review `PROJECT_STATUS.md` before continuing. If Claude's context runs out, start a new chat in this same folder and ask it to read `CLAUDE.md`, `PROJECT_BRIEF.md`, and `PROJECT_STATUS.md` and resume from the exact next action recorded there.
+**First task:** inspect `supabase.sql` and fix the critical host authorization / answer-key exposure issue documented in `PROJECT_STATUS.md`. Do not add a service-role key to browser code. Also verify the server rejects invalid tile orders. After that, address the dropdown editor and other listed gaps.
 
+After each stage, update `PROJECT_STATUS.md` with changes, remaining work, setup state, and what was actually verified. Do not deploy the site or invent event content.
